@@ -6,14 +6,14 @@ A Claude skill that builds a nine-block Business Model Canvas for a company or p
 
 ### Claude.ai
 
-1. Go to the Releases page of this repo and download `business-model-canvas.zip`.
+1. Download `business-model-canvas.zip` from this repo.
 2. In Claude.ai, open Settings, then Capabilities, then Skills.
 3. Choose Upload skill and select the zip file.
 4. Turn the skill on.
 
 ### Claude Code
 
-1. Clone this repo, or download the zip from Releases.
+1. Clone this repo, or use the zip in this repo.
 2. Put the folder in `~/.claude/skills/business-model-canvas/` for all projects, or in `.claude/skills/business-model-canvas/` inside one project.
 3. Restart Claude Code.
 
